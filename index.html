@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- =========================================================
+     HETAUDA GAMING ZONE
+     6 MACHINE GAMING TIMER
+========================================================= -->
+
+
+<!-- =========================
+     CINEMATIC ENTRY
+========================= -->
+
+<div id="gzEntry">
+
+  <div class="gz-noise"></div>
+  <div class="gz-grid"></div>
+  <div class="gz-glow"></div>
+  <div class="gz-scan"></div>
+
+  <div class="gz-particles">
+    <i></i><i></i><i></i><i></i><i></i>
+    <i></i><i></i><i></i><i></i><i></i>
+    <i></i><i></i><i></i><i></i><i></i>
+    <i></i><i></i><i></i><i></i><i></i>
+  </div>
+
+  <div class="gz-corner gz-corner-1"></div>
+  <div class="gz-corner gz-corner-2"></div>
+  <div class="gz-corner gz-corner-3"></div>
+  <div class="gz-corner gz-corner-4"></div>
+
+
+  <div class="gz-entry-content">
+
+    <!-- SYSTEM STATUS -->
+
+    <div class="gz-system-line">
+      <span class="gz-system-dot"></span>
+
+      GAMING SYSTEM
+
+      <span class="gz-system-status">
+        ONLINE
+      </span>
+    </div>
+
+
+    <!-- LOGO -->
+
+    <div class="gz-logo">
+
+      <div class="gz-logo-back">
+        HETAUDA
+      </div>
+
+      <h1>
+        HETAUDA
+      </h1>
+
+      <div class="gz-logo-sub">
+        GAMING ZONE
+      </div>
+
+    </div>
+
+
+    <!-- TAGLINE -->
+
+    <div class="gz-tagline">
+      PLAY
+      <b>•</b>
+      COMPETE
+      <b>•</b>
+      DOMINATE
+    </div>
+
+
+    <!-- MACHINE BOOT STATUS -->
+
+    <div class="gz-machines">
+
+      <div class="gz-machine">
+        <span>🖥️</span>
+        <strong>PC 01</strong>
+        <small>ONLINE</small>
+      </div>
+
+      <div class="gz-machine">
+        <span>🖥️</span>
+        <strong>PC 02</strong>
+        <small>ONLINE</small>
+      </div>
+
+      <div class="gz-machine">
+        <span>🖥️</span>
+        <strong>PC 03</strong>
+        <small>ONLINE</small>
+      </div>
+
+      <div class="gz-machine">
+        <span>🎮</span>
+        <strong>PS5 SLIM</strong>
+        <small>ONLINE</small>
+      </div>
+
+      <div class="gz-machine">
+        <span>🎮</span>
+        <strong>PS5 DISK</strong>
+        <small>ONLINE</small>
+      </div>
+
+      <div class="gz-machine">
+        <span>🏎️</span>
+        <strong>WHEEL 01</strong>
+        <small>ONLINE</small>
+      </div>
+
+    </div>
+
+
+    <!-- LOADING -->
+
+    <div class="gz-loading">
+
+      <div class="gz-loading-head">
+
+        <span id="gzLoadingText">
+          INITIALIZING GAMING SYSTEM
+        </span>
+
+        <strong id="gzPercent">
+          0%
+        </strong>
+
+      </div>
+
+
+      <div class="gz-loading-track">
+
+        <div
+          id="gzProgress">
+        </div>
+
+      </div>
+
+
+      <div class="gz-loading-foot">
+
+        <span>
+          HGTZ // 2026
+        </span>
+
+        <span id="gzBootState">
+          BOOTING
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ENTRY CORNERS -->
+
+  <div class="gz-footer">
+    HETAUDA GAMING ZONE
+    <span>// SYSTEM READY</span>
+  </div>
+
+</div>
+
+
+
+<!-- =========================
+     MAIN APPLICATION
+========================= -->
+
+<div class="app">
+
+
+  <!-- =========================
+       HEADER
+  ========================= -->
+
+  <header class="header">
+
+    <!-- BRAND -->
+
+    <div class="brand">
+
+      <div class="brand-icon">
+        🎮
+      </div>
+
+      <div>
+
+        <h1>
+          HETAUDA GAMING ZONE
+        </h1>
+
+        <p>
+          GAMING SESSION TIMER
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- HEADER ACTIONS -->
+
+    <div class="header-actions">
+
+      <!-- OWNER BUTTON -->
+
+      <button
+        type="button"
+        class="owner-button"
+        onclick="openOwnerMode()">
+
+        🔐 OWNER
+
+      </button>
+
+
+      <!-- LIVE -->
+
+      <div class="live">
+
+        <span></span>
+
+        LIVE
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+
+  <!-- =========================
+       DASHBOARD
+  ========================= -->
+
+  <section class="dashboard">
+
+
+    <!-- TOTAL -->
+
+    <div class="stat-card">
+
+      <div class="stat-icon">
+        🎮
+      </div>
+
+      <div>
+
+        <strong id="totalMachines">
+          6
+        </strong>
+
+        <small>
+          TOTAL MACHINES
+        </small>
+
+      </div>
+
+    </div>
+
+
+    <!-- IN USE -->
+
+    <div class="stat-card">
+
+      <div class="stat-icon active">
+        ●
+      </div>
+
+      <div>
+
+        <strong id="activeMachines">
+          0
+        </strong>
+
+        <small>
+          IN USE
+        </small>
+
+      </div>
+
+    </div>
+
+
+    <!-- AVAILABLE -->
+
+    <div class="stat-card">
+
+      <div class="stat-icon free">
+        ●
+      </div>
+
+      <div>
+
+        <strong id="availableMachines">
+          6
+        </strong>
+
+        <small>
+          AVAILABLE
+        </small>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- =========================
+       MACHINE SECTION
+  ========================= -->
+
+  <main class="machine-section">
+
+
+    <!-- SECTION HEADER -->
+
+    <div class="section-header">
+
+      <div>
+
+        <div class="section-kicker">
+          HGTZ // CONTROL CENTER
+        </div>
+
+        <h2>
+          GAMING STATIONS
+        </h2>
+
+        <p>
+          Manage all gaming sessions
+        </p>
+
+      </div>
+
+
+      <!-- STATION COUNTER -->
+
+      <div class="station-counter">
+
+        <span>
+          ●
+        </span>
+
+        06 STATIONS
+
+      </div>
+
+    </div>
+
+
+
+    <!--
+      JAVASCRIPT CREATES
+      ALL 6 MACHINE CARDS
+    -->
+
+    <div
+      id="machineGrid"
+      class="machine-grid">
+    </div>
+
+  </main>
+
+
+
+  <!-- =========================
+       FOOTER
+  ========================= -->
+
+  <footer>
+
+    <span>
+      🎮 HETAUDA GAMING ZONE
+    </span>
+
+    <span>
+      GAMING SESSION MANAGEMENT SYSTEM
+    </span>
+
+  </footer>
+
+</div>
+
+
+
+<!-- =========================
+     TOAST
+========================= -->
+
+<div
+  id="toast"
+  class="toast">
+
+  <div class="toast-icon">
+    ✓
+  </div>
+
+  <div>
+
+    <strong>
+      SYSTEM
+    </strong>
+
+    <span id="toastMessage"></span>
+
+  </div>
+
+</div>
+
+
+
+<!-- =========================
+     OWNER LOGIN
+========================= -->
+
+<div
+  id="ownerLogin"
+  class="owner-login">
+
+
+  <div class="owner-box">
+
+
+    <div class="owner-icon">
+      🔐
+    </div>
+
+
+    <h2>
+      OWNER MODE
+    </h2>
+
+
+    <p>
+      Enter owner PIN to continue
+    </p>
+
+
+    <input
+      type="password"
+      id="ownerPinInput"
+      inputmode="numeric"
+      maxlength="4"
+      autocomplete="off"
+      placeholder="••••"
+    >
+
+
+    <button
+      type="button"
+      id="ownerLoginBtn">
+
+      UNLOCK
+
+    </button>
+
+
+    
+    <div
+      id="ownerError">
+    </div>
+
+  </div>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
